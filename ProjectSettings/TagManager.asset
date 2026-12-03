@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - LevelExit
+  - LevelFall
+  - Bonus
+  - Enemy
+  - Heart
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Bg props
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 760194277
+    locked: 0
+  - name: Tilemap
+    uniqueID: 905933051
+    locked: 0
+  - name: Props
+    uniqueID: 3000777593
+    locked: 0
+  - name: Platforms
+    uniqueID: 719698831
+    locked: 0
+  - name: Player
+    uniqueID: 1874603943
+    locked: 0
+  - name: Enemies
+    uniqueID: 2867503809
+    locked: 0
+  - name: Foreground
+    uniqueID: 2365439401
+    locked: 0
+  m_RenderingLayers:
+  - Default

@@ -1,0 +1,51 @@
+# Foldery generowane automatycznie przez Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Pamięć podręczna i dane tymczasowe
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Foldery narzędzi zewnętrznych i IDE
+/.vs/
+/.vscode/
+/.idea/
+/.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Pliki specyficzne dla systemów operacyjnych
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Pakiety kompilacji i raporty błędów
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+sysinfo.txt
